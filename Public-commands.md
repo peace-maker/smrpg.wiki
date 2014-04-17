@@ -1,4 +1,3 @@
-# Public chat commands
 ## Core commands in smrpg.smx
 ### rpg / rpgmenu
 Opens the main rpg menu which gives access to all the other features.
