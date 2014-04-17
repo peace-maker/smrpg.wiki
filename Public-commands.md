@@ -29,9 +29,11 @@ Contains a list of all upgrades. When selecting one, you'll get a more detailed 
 ### rpgexp
 Opens a list with the last 50 reasons you got experience for (amount can be changed by convar). Here you can check what that last kill earned you or why you didn't level up yet.
 The menu looks like:
+```
   45 exp. for killing Ivan
   123 exp. for winning the round
   9 exp. for hurting Alfred
+```
 
 ## Gifting command in smrpg_gifting.smx
 ### rpggift <#userid|steamid|name> <credits>
