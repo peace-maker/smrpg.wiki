@@ -10,6 +10,7 @@ For Admins:
 * Admin menu
 * Managing upgrades
 * ConVar list
+* [Importing from THC RPG](Importing-THC-RPG-database)
 
 For Developers:
 * Creating upgrades
