@@ -6,7 +6,7 @@ For Players:
 * Upgrade descriptions
 
 For Admins:
-* Admin commmands
+* [Admin commmands](Admin-commands)
 * Admin menu
 * Managing upgrades
 * ConVar list
