@@ -7,6 +7,7 @@ The admin menu checks for access to the equivalent admin commands where applicab
 All commands support multi targeting like `@all` or `@ct`.
 
 ## Command list in core smrpg
+* _sm_rpgadmin_ - Open the rpg admin menu. This is a shortcut to the sm_admin admin menu category.
 * _smrpg_player_ - Get info about a certain player. Usage `smrpg_player <player name | userid | steamid>`
 
 Example output:
