@@ -1,4 +1,4 @@
-Some upgrades on the list are already in smrpg, or a variation of the upgrade. (just to keep track of config, etc.)
+Some upgrades on the list are already in smrpg, or a variation of the upgrade. (just to keep track of config, details, etc.)
 
 *For Light Firearms, Heavy Firearms, Grenades, Miscellaneous, and Engineer, Each item is locked (restricted) until that level is bought, can remove items from each list in a config.
 
