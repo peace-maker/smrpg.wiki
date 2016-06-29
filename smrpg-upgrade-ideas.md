@@ -19,11 +19,15 @@ For CS:GO - Default mac-10 - lvl 1 MP9 - lvl 2 - PP-Bizon - lvl 3 sawed-off - lv
 lvl 11 XM1014 - lvl 12 Ak-47 - lvl 13 M4A4 - lvl 14 AUG/SG553 - lvl 15 SSG 08 - lvl 16 AWP - lvl 17 SCAR-20 - lvl 18 G3SG1 - lvl 19 M249 - lvl 20 Negev
 
 3. Grenades - (Unlocked at start, Spawn with all lvls purchased only) - 
+
 For CS:S - lvl 1 flashbang - lvl 2 smokenade - lvl 3 HEnade
+
 For CS:GO - lvl 1 flashbang - lvl 2 Decoynade - lvl 3 smokenade - lvl 4 HEnade - lvl 5 Incendiary nade - lvl 6 Molotov
 
 4. Miscellaneous - (Unlocked at start, Spawn with all lvls purchased only) - 
+
 For CS:S - lvl 1 Kevlar, Helmet, and defuse kit (will give 100 Armor, and defuse kit CT only) - lvl 2 Night Vision
+
 For CS:GO - lvl 1 Kevlar, Helmet, and defuse kit (will give 100 armor, and defuse kit CT only) - lvl 2 Zeus x27
 
 5. Engineer (Binded) - (unlocked at start, not purchased) - Able to spawn 1 breakable and unmovable prop, can pick which to spawn after purchase, able to delete/replace/spawn 
