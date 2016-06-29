@@ -1,4 +1,4 @@
-*Note:This is everything i've thought of with smrpg. Some skills on the list are already in smrpg (just to keep track of config, etc.) Some ideas we most likely might not use, (like the Premium/Free User) but i wanted to show everything and see what you thought of them.*
+*Note:This is everything i've thought of with smrpg. Some ideas we most likely might not use, (like the Premium/Free User) but i wanted to show everything and see what you thought of them.*
 
 I've covered a lot of detail here, but if you have any questions let me know or if i've missed details about something. (Like being able to use MySQL and SQLite at the same time... I don't believe it's possible, but i  am not 100% sure.)
 
