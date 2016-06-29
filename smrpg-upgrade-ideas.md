@@ -6,11 +6,13 @@ Skills: (currently 280 skills)
 
 1. Light Firearms (Secondary Weapons) - (Unlocked at start, can pick which weapon to use from purchased) - 
 For CS:S - Default Knife/Glock - lvl 1 P228 - lvl 2 five-seven - lvl 3 USP - lvl 4 deagle - lvl 5 dualies
+
 For CS:GO - Default Knife/Glock - lvl 1 P2000 - lvl 2 tec-9 - lvl 3 P250 - lvl 4 Five-Seven - lvl 5 Desert Eagle - lvl 6 Dual Berettas
 
 2. Heavy Firearms (Primary Weapons) - (Unlocked at start, can pick which weapon to use from purchased) - 
 For CS:S - Default mac10 - lvl 1 tmp - lvl 2 mp5 - lvl 3 m3 - lvl 4 ump - lvl 5 galil - lvl 6 famas - lvl 7 p90 - lvl 8 ak47 - lvl 9 Scout - lvl 10 XM1014 - lvl 11 m4a1 - lvl 12 SG-552 - 
 lvl 13 AUG - lvl 14 SG-550 - lvl 15 AWP - lvl 16 G3/SG-1 - lvl 17 m249 
+
 For CS:GO - Default mac-10 - lvl 1 MP9 - lvl 2 - PP-Bizon - lvl 3 sawed-off - lvl 4 Nova - lvl 5 MP7 - lvl 6 UMP-45 - lvl 7 Galil AR - lvl 8 Mag-7 - lvl 9 FAMAS - lvl 10 P90 - 
 lvl 11 XM1014 - lvl 12 Ak-47 - lvl 13 M4A4 - lvl 14 AUG/SG553 - lvl 15 SSG 08 - lvl 16 AWP - lvl 17 SCAR-20 - lvl 18 G3SG1 - lvl 19 M249 - lvl 20 Negev
 
