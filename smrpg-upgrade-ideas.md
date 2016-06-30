@@ -1,15 +1,17 @@
 Some upgrades on the list are already in smrpg, or a variation of the upgrade. (just to keep track of config, details, etc.)
 
+I've put three stars (***) ABOVE the ones that i think are at least feasible.
+
 *For Light Firearms, Heavy Firearms, Grenades, Miscellaneous, and Engineer, Each item is locked (restricted) until that level is bought, can remove items from each list in a config.
 
 Skills: (currently 280 skills)
-
+***
 1. Light Firearms (Secondary Weapons) - (Unlocked at start, can pick which weapon to use from purchased) - 
 
 For CS:S - Default Knife/Glock - lvl 1 P228 - lvl 2 five-seven - lvl 3 USP - lvl 4 deagle - lvl 5 dualies
 
 For CS:GO - Default Knife/Glock - lvl 1 P2000 - lvl 2 tec-9 - lvl 3 P250 - lvl 4 Five-Seven - lvl 5 Desert Eagle - lvl 6 Dual Berettas
-
+***
 2. Heavy Firearms (Primary Weapons) - (Unlocked at start, can pick which weapon to use from purchased) - 
 
 For CS:S - Default mac10 - lvl 1 tmp - lvl 2 mp5 - lvl 3 m3 - lvl 4 ump - lvl 5 galil - lvl 6 famas - lvl 7 p90 - lvl 8 ak47 - lvl 9 Scout - lvl 10 XM1014 - lvl 11 m4a1 - lvl 12 SG-552 - 
@@ -17,13 +19,13 @@ lvl 13 AUG - lvl 14 SG-550 - lvl 15 AWP - lvl 16 G3/SG-1 - lvl 17 m249
 
 For CS:GO - Default mac-10 - lvl 1 MP9 - lvl 2 - PP-Bizon - lvl 3 sawed-off - lvl 4 Nova - lvl 5 MP7 - lvl 6 UMP-45 - lvl 7 Galil AR - lvl 8 Mag-7 - lvl 9 FAMAS - lvl 10 P90 - 
 lvl 11 XM1014 - lvl 12 Ak-47 - lvl 13 M4A4 - lvl 14 AUG/SG553 - lvl 15 SSG 08 - lvl 16 AWP - lvl 17 SCAR-20 - lvl 18 G3SG1 - lvl 19 M249 - lvl 20 Negev
-
+***
 3. Grenades - (Unlocked at start, Spawn with all lvls purchased only) - 
 
 For CS:S - lvl 1 flashbang - lvl 2 smokenade - lvl 3 HEnade
 
 For CS:GO - lvl 1 flashbang - lvl 2 Decoynade - lvl 3 smokenade - lvl 4 HEnade - lvl 5 Incendiary nade - lvl 6 Molotov
-
+***
 4. Miscellaneous - (Unlocked at start, Spawn with all lvls purchased only) - 
 
 For CS:S - lvl 1 Kevlar, Helmet, and defuse kit (will give 100 Armor, and defuse kit CT only) - lvl 2 Night Vision
@@ -56,7 +58,7 @@ lvl 1 Counteracts chance by 1% making lvl 1 instagib useless, so on...
 
 13. Armor - (unlocked at start, not purchased) - Increases max amount of armor a player can have (Doesn't affect Bought armor, still buy 100 armor) - 
 lvl 1 +25 Armor - lvl 2 +50 Armor, so on...
-
+***
 14. RegenArmor - (unlocked at start, Needs at least Miscellaneous lvl 1 to work) - Regenerates Armor every 15 seconds - 
 lvl 1 regen 2 armor, lvl 2 regen 4 armor, so on...
 
@@ -72,7 +74,7 @@ lvl 1 5% chance - lvl 2 10% chance, so on...
 
 18. PlagueMedication - (unlocked at start, not purchased) - Counteracts PlaguedBullets - 
 lvl 1 5% decrease - lvl 2 10% decrease, so on...
-
+***
 19. AmmoDrain - (unlocked at start, not purchased) - % chance to Drain 1 ammo from enemies clip - 
 lvl 1 5% - lvl 2 10%, so on...
 
@@ -87,7 +89,7 @@ lvl 1 regen chance 1%-10% - lvl 2 regen chance 10%-20%, so on...
 
 23. StickyNades - (unlocked at start, not purchased, sticks only to enemy players, not walls, ground, etc.) - % chance HEnades you throw will stick to your enemy - 
 lvl 1 5% chance - lvl 2 10% chance, so on...
-
+***
 24. SpawnProtection - (unlocked at start, not purchased) - Protects you from any kind of damage when spawned and active, 
 nullifies all skill affects and damage when active (counts down how long you're protected for and when it ends) - 
 lvl 1 1 second(s) of protection after spawning - lvl 2 2 second(s) of protection, so on...
@@ -97,10 +99,10 @@ lvl 1 5% Faster reload - lvl 2 10% faster reload, so on...
 
 26. RapidFire - (unlocked at start, not purchased) - Increases fire rate - 
 lvl 1 increases fire rate by 5% - lvl 2 10%, so on...
-
+***
 27. LessRecoil - (unlocked at start, not purchased) - Less recoil - 
 lvl 1 2% less recoil - lvl 2 4% less recoil, so on...
-
+***
 28. QuickDraw - (unlocked at start, not purchased) - Switch weapons faster - 
 lvl 1 5% faster weapon switching - lvl 2 10% faster, so on...
 
@@ -118,7 +120,7 @@ lvl 1 5 damage - lvl 2 10 damage, so on...
 
 33. Speed - (unlocked at start, not purchased) - 
 lvl 1 +5% normal speed - lvl 2 +10% normal speed, so on...
-
+***
 34. Multijump - (unlocked at start, not purchased) - Able to jump again while in the air like a Scout in TF2 - 
 lvl 1 1 extra jump - lvl 2 2 extra jumps, so on...
 
@@ -132,7 +134,7 @@ lvl 1 95% visibility - lvl 2 90% visibility, so on...
 lvl 1 5% chance - lvl 2 10%, so on...
 38. Unstealth+ - (unlocked at start, Needs at least Unstealth lvl 1 to work) - increases time they are visible for - 
 lvl 1 2 sec - lvl 2 3 sec, so on...
-
+***
 39. Impulse - (unlocked at start, not purchased) - % chance to refill your clip with 1 bullet when hurt - 
 lvl 1 5% chance and 1 bullet - lvl 2 10% chance and 1 bullet, so on...
 40. Impulse+ - (unlocked at start, Needs at least Impulse lvl 1 to work) - Increases number of bullets given by Impulse - 
@@ -142,11 +144,11 @@ lvl 1 2 bullets - lvl 2 3 bullets, so on...
 lvl 1 5% faster - lvl 2 10% faster, so on...
 42. Adrenaline+ - (unlocked at start, Needs at least Adrenaline lvl 1 to work) - Increases duration of Adrenaline - 
 lvl 1 0.2 seconds - lvl 2 0.3 seconds, so on...
-
+***
 43. Disable - (unlocked at start, not purchased) - % chance to force someone to drop their weapons when you shoot them 
 (Doesn't work with pistols, Only applies if you get a headshot or armshot) - 
 lvl 1 5% chance - lvl 2 10% chance, so on...
-
+***
 44. Anti-Disable - (unlocked at start, not purchased) - Counteracts % chance of someone disabling you with Disable - 
 lvl 1 5% decrease - lvl 2 10% decrease, so on...
 
@@ -182,7 +184,7 @@ lvl 1 set enemy on fire for 1 seconds - lvl 2 set enemy on fire for 2 seconds, s
 
 56. FrostNade - (unlocked at start, not purchased) - 
 lvl 1 slow enemies for 1 seconds - lvl 2 slow enemies for 2 seconds, so on...
-
+***
 57. BrightLight - (unlocked at start, not purchased) - causes damage if in range of flashbang light - 
 lvl 1 5 dmg - lvl 2 10 dmg, so on...
 
@@ -205,56 +207,56 @@ lvl 1 10 feet - lvl 2 15 feet, so on...
 
 64. Dead Man's Switch - (unlocked at start, not purchased) - % chance your body explodes when you die dealing massive AoE damage - 
 lvl 1 5% chance - lvl 2 10% chance, so on...
-
+***
 65. Respawn - (unlock at start, not purchased, no respawn until purchase) - % chance to respawn once after death in a single round (Does not work if you're the only one alive on the team, 100% max) - 
 lvl 1 1%-10% chance to respawn - lvl 2 10%-20% chance, so on...
-
+***
 66. PistolAmateur - (unlocked at start, not purchased) - % chance to cause Double Damage - 
 lvl 1 10% chance - lvl 2 20%, so on...
 67. PistolExpert - (unlocked at start, Needs at least PistolAmateur lvl 1 to work) - 
 lvl 1 Causes Amateur to do Triple Damage instead of double - lvl 2 Quadruple, so on...
-
+***
 68. SMGAmateur - (unlocked at start, not purchased) - % chance to cause Double Damage - 
 lvl 1 10% chance - lvl 2 20%, so on...
 69. SMGExpert - (unlocked at start, Needs at least SMGAmateur lvl 1 to work) - 
 lvl 1 Causes Amateur to do Triple Damage instead of double - lvl 2 Quadruple, so on...
-
+***
 70. ShotgunAmateur - (unlocked at start, not purchased) - % chance to cause Double Damage - 
 lvl 1 10% chance - lvl 2 20%, so on...
 71. ShotgunExpert - (unlocked at start, Needs at least ShotgunAmateur lvl 1 to work) - 
 lvl 1 Causes Amateur to do Triple Damage instead of double - lvl 2 Quadruple, so on...
-
+***
 72. RifleAmateur - (unlocked at start, not purchased) - % chance to cause Double Damage - 
 lvl 1 10% chance - lvl 2 20%, so on...
 73. RifleExpert - (unlocked at start, Needs at least RifleAmateur lvl 1 to work) - 
 lvl 1 Causes Amateur to do Triple Damage instead of double - lvl 2 Quadruple, so on...
-
+***
 74. SniperAmateur - (unlocked at start, not purchased) - % chance to cause Double Damage - 
 lvl 1 10% chance - lvl 2 20%, so on...
 75. SniperExpert - (unlocked at start, Needs at least SniperAmateur lvl 1 to work) - 
 lvl 1 Causes Amateur to do Triple Damage instead of double - lvl 2 Quadruple, so on...
-
+***
 76. NadeAmateur - (unlocked at start, not purchased) - % chance to cause Double Damage - 
 lvl 1 10% chance - lvl 2 20%, so on...
 77. NadeExpert - (unlocked at start, Needs at least NadeAmateur lvl 1 to work) - 
 lvl 1 Causes Amateur to do Triple Damage instead of double - lvl 2 Quadruple, so on...
-
+***
 78. LightMachineGunAmateur - (unlocked at start, not purchased) - % chance to cause Double Damage - 
 lvl 1 10% chance - lvl 2 20%, so on...
 79. LightMachineGunExpert -  (unlocked at start, Needs at least LightMachineGunAmateur lvl 1 to work) - 
 lvl 1 Causes Amateur to do Triple Damage instead of double - lvl 2 Quadruple, so on...
-
+***
 80. KnifeAmateur - (unlocked at start, not purchased) - % chance to cause Double Damage - 
 lvl 1 10% chance - lvl 2 20%, so on...
 81. KnifeExpert - (unlocked at start, Needs at least KnifeAmateur lvl 1 to work) - 
 lvl 1 Causes Amateur to do Triple Damage instead of double - lvl 2 Quadruple, so on...
-
+***
 82. MirrorDamage - (unlocked at start, not purchased) - % of the damage taken back to attacker - 
 lvl 1 5% - lvl 2 10%, so on...
 
 83. Anti-MirrorDamage - (unlocked at start, not purchased) - Counteracts % damage taken away from mirror damage - 
 lvl 1 5% decrease - lvl 2 10%, so on...
-
+***
 84. PositionSwap - (unlocked at start, not purchased) - % Chance to swap positions when damaging an enemy - 
 lvl 1 5% chance - lvl 2 10% chance, so on...
 
@@ -264,31 +266,31 @@ lvl 1 5% decrease - lvl 2 10%, so on...
 86. ThrowingKnives - (unlocked at start, not purchased, left click only, Doesn't work with KnifeAmateur, KnifeExpert, or IceStab) - 
 Able to throw your knife at the enemy within 5 feet from you for 5 damage - 
 lvl 1 spawn with 1 throwable knife - lvl 2 spawn with 2, so on...
-
+***
 87. USPZerker - (unlocked at start, not purchased, Only works with USP) - % chance to do a massive amount of damage your next shot when damaged- 
 lvl 1 1% and 1000 damage - lvl 2 2% and 2000 damage, so on...
-
+***
 88. SneakyFeet - (unlocked at start, not purchased) - Silence your footsteps - 
 lvl 1 5% quieter - lvl 2 10% quieter, so on...
-
+***
 89. Antifall - (unlocked at start, not purchased) - % chance to regain 1% of your HP back after taking damage from a fall (This skill won't save you if the damage is higher than your HP) - 
 lvl 1 1% chance - lvl 2 2% chance, so on...
 90. Antifall+ - (unlocked at start, Needs at least Antifall lvl 1 to work) - Increases % of HP Antifall gives back - 
 lvl 1 2% HP - lvl 2 3% HP, so on...
-
+***
 91. Arsenal - (unlocked at start, not purchased) - % chance to find cash and ammo from breakable objects (default 0 cash and 0 ammo) - 
 lvl 1 5% chance - lvl 2 10% chance, so on...
 92. Arsenal+ - (unlocked at start, Needs Arsenal lvl 1 to work) - Increases Cash and Ammo found in breakable objects - lvl 1 5 cash and 1 ammo - 
 lvl 2 10 cash and 2 ammo, so on...
-
+***
 93. Treasure - (unlocked at start, not purchased) - Gain 5 Exp from breaking objects (chairs, tables, vases, etc.) - 
 lvl 1 1 object - lvl 2 2 objects, so on...
 94. Treasure+ - (unlocked at start, Needs Treasure lvl 1 to work) - Increases Exp gained from broken objects - 
 lvl 1 10 exp - lvl 2 15 exp, so on...
-
+***
 95. Respawn+ - (unlocked at start, Needs Respawn lvl 1 to work) - Increases how many times you can respawn in a single round - 
 lvl 1 2 times - lvl 2 3 times, so on...
-
+***
 96. HEnadePouch - (unlocked at start, not purchased) - Increases grenade carrying capacity - 
 lvl 1 2 grenades - lvl 2 3 grenades, so on...
 
@@ -296,7 +298,7 @@ lvl 1 2 grenades - lvl 2 3 grenades, so on...
 lvl 1 defuse kit, night vision, and armor - lvl 2 New: flash grenades, and also lvl 1 stuff - lvl 3 New: smoke grenades, and also lvl 1 and 2 stuff - 
 lvl 4 New: HE grenades, and also lvl 1, 2, and 3 stuff - lvl 5 New: Secondary Weapon, and also lvl 1, 2, 3, and 4 stuff - 
 lvl 6 New: Primary Weapon, and also lvl 1, 2, 3, 4 and 5 stuff
-
+***
 98. PickPocket - (unlocked at start, not purchased) - % chance to steal 5 cash from your enemy when you shoot them - 
 lvl 1 5% - lvl 2 10%, so on...
 99. PickPocketPro - (unlocked at start, Needs PickPocket lvl 1 to work) - Increases amount of cash stolen - 
@@ -304,10 +306,10 @@ lvl 1 10 cash - lvl 2 15 cash, so on...
 
 100. TightPockets - (unlocked at start, not purchased) - Counteracts % chance enemy will steal your cash - 
 lvl 1 5% decrease - lvl 2 10% decrease, so on...
-
+***
 101. USPAmmoPouch - (unlocked at start, not purchased) - Increases the size of your USP Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 102. SplashDamage - (unlocked at start, not purchased) - % chance to deal 1% damage to any enemy teammates surrounding the enemy you shot - 
 lvl 1 5% chance - lvl 2 10% chance, so on...
 103. SplashDamagePro - (unlocked at start, Needs SplashDamage lvl 1 to work) - Increases the amount of splash damage you do by % - 
@@ -315,13 +317,13 @@ lvl 1 2% - lvl 2 3%, so on...
 
 104. Anti-Splash - (unlocked at start, not purchased) - Counteracts chance of enemy splash damaging you (This skill only affects the teammates of the enemy you shot) - 
 lvl 1 5% - lvl 2 10%, so on...
-
+***
 105. GiantsWallet - (unlocked at start, not purchased) - Can hold more cash - 
 lvl 1 17000 - lvl 2 18000, so on...
-
+***
 106. Suppressor - (unlocked at start, not purchased) - Reduces the amount of noise the gun makes when fired - 
 lvl 1 5% quieter - lvl 2 10% quieter, so on...
-
+***
 107. RegenCash - (unlocked at start, not purchased) - Regenerates cash every few seconds - 
 lvl 1 1 cash - lvl 2 2 cash, so on...
 
@@ -345,7 +347,7 @@ lvl 1 14.5 seconds - lvl 2 14 seconds, so on...
 
 114. PlaguedBulletsPro - (unlocked at start, Needs PlaguedBullets lvl 1 to work) - Increases damage and duration of PlaguedBullets - 
 lvl 1 2 damage every second for 2 seconds - lvl 2 4 damage every second for 4 seconds, so on...
-
+***
 115. ScubaGear - (unlocked at start, not purchased) - Survive underwater longer without being hurt - 
 lvl 1 2 seconds - lvl 2 4 seconds, so on...
 
@@ -363,73 +365,73 @@ lvl 1 - lvl 2, so on...
 
 120. FunDeath - (unlocked at start, not purchased) - Makes your enemies ragdoll do different things right after death (normal is just disappear after 10 seconds) - 
 lvl 1 dissolve - lvl 2 dissolve with light - lvl 3 dissolve with light and energy - max lvl random, so on...
-
+***
 121. Glock18AmmoPouch - (unlocked at start, not purchased) - Increases the size of your Glock 18 Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 122. P228AmmoPouch - (unlocked at start, not purchased) - Increases the size of your P228 Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 123. fiveseveNAmmoPouch - (unlocked at start, not purchased) - Increases the size of your Five-seveN Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 124. DeagleAmmoPouch - (unlocked at start, not purchased) - Increases the size of your Deagles Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 125. DualBerettasAmmoPouch - (unlocked at start, not purchased) - Increases the size of your Dual 96G Elite Berettas Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 126. MAC10AmmoPouch - (unlocked at start, not purchased) - Increases the size of your MAC10 Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 127. TMPAmmoPouch - (unlocked at start, not purchased) - Increases the size of your TMP Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 128. MP5AmmoPouch - (unlocked at start, not purchased) - Increases the size of your MP5 Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 129. UMPAmmoPouch - (unlocked at start, not purchased) - Increases the size of your UMP Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 130. P90AmmoPouch - (unlocked at start, not purchased) - Increases the size of your P90 Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 131. M3AmmoPouch - (unlocked at start, not purchased) - Increases the size of your M3 Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 132. XM1014AmmoPouch - (unlocked at start, not purchased) - Increases the size of your XM1014 (Auto-Shotgun) Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 133. GalilAmmoPouch - (unlocked at start, not purchased) - Increases the size of your Galil Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 134. FAMASAmmoPouch - (unlocked at start, not purchased) - Increases the size of your FAMAS Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 135. AK47AmmoPouch - (unlocked at start, not purchased) - Increases the size of your AK47 Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 136. M4A1AmmoPouch - (unlocked at start, not purchased) - Increases the size of your M4A1 carbine Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 137. SG-552AmmoPouch - (unlocked at start, not purchased) - Increases the size of your SG-552 commando (Rifle) Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 138. AUGAmmoPouch - (unlocked at start, not purchased) - Increases the size of your AUG Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 139. M249AmmoPouch - (unlocked at start, not purchased) - Increases the size of your M249 Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 140. ScoutAmmoPouch - (unlocked at start, not purchased) - Increases the size of your Scout Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 141. G3/SG-1AmmoPouch - (unlocked at start, not purchased) - Increases the size of your G3/SG-1 (T's Auto-Sniper) Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 142. SG-550AmmoPouch - (unlocked at start, not purchased) - Increases the size of your SG-550 commando (CT's Auto-Sniper) Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
-
+***
 143. AWPAmmoPouch - (unlocked at start, not purchased) - Increases the size of your AWP Ammo Stash - 
 lvl 1 +10 ammo - lvl 2 +15 ammo, so on...
 
@@ -501,7 +503,7 @@ lvl 1 5 extra bullets - lvl 2 10 extra bullets, so on...
 
 166. AWPExtendedClip - (unlocked at start, not purchased) - increases size of your AWP clip - 
 lvl 1 5 extra bullets - lvl 2 10 extra bullets, so on...
-
+***
 167. StartingCash - (unlocked at start, not purchased) - increases how much cash you start with when you first join a team (This stops increasing if higher than GiantsWallet cash)- 
 Default 800 - lvl 1 850 - lvl 2 900, so on...
 
@@ -516,13 +518,13 @@ lvl 1 1 second - lvl 2 2 seconds, so on...
 
 171. Anti-Frostnade - (unlocked at start, not purchased) - Decreases time Frostnade has on you - 
 lvl 1 1 second - lvl 2 2 seconds, so on...
-
+***
 172. SmokenadePouch - (unlocked at start, not purchased) - Increases Smoke nade carrying capacity - 
 lvl 1 3 smokes - lvl 2 4 smokes, so on...
 
 173. AmmoDrainPro - (unlocked at start, Needs AmmoDrain lvl 1 to work) - Increases amount of ammo drained - 
 lvl 1 2 ammo - lvl 2 3 ammo, so on...
-
+***
 174. SpawnHealth - (unlocked at start, not purchased) - Increases amount of Health you spawn with (only goes to your Health level) - 
 lvl 1 125 HP - lvl 2 150 HP, so on...
 
@@ -546,7 +548,7 @@ lvl 1 15 feet - lvl 2 20 feet, so on...
 
 180. SprayPic - (unlocked at start, not purchased) - Enables you to spray your designated picture in-game - 
 Only 1 level
-
+***
 181. Hitman - (unlocked at start, not purchased) - Increases amount of money you earn for killing an enemy - 
 lvl 1 200 - lvl 2 210, so on...
 
@@ -579,7 +581,7 @@ lvl 1 Normal - lvl 2 Hard - lvl 3 Expert
 193. CompanionsTime - (unlocked at start, Needs Companions lvl 1 to work) - Increases duration of the spawned bot 
 (Only stays for this duration if not killed, once time is up, bot disappears/kicked from server) - 
 lvl 1 5 seconds - lvl 2 6 seconds, so on...
-
+***
 194. InvigoratingBullets - (unlocked at start, not purchased) - Heal teammates by shooting them - 
 lvl 1 1 health/bullet - lvl 2 2 health/bullet, so on...
 
@@ -594,14 +596,14 @@ lvl 1 5% increase - lvl 2 10% increase, so on...
 197. Rage - (unlocked at start, not purchased) - % chance to give damage resistance, increased damage done, and speed boost to yourself when being shot -  
 (all 3 lasts 10 seconds, with a 50% dmg resist, 100% damage boost, and 150% speed boost, Adds to whatever your Speed, Damage+, and Weapon Pro level are) - 
 lvl 1 1% chance - lvl 2 2% chance, so on...
-
+***
 198. Health Redemption - (unlocked at start, not purchased) - Adds a percentage of your health to a random alive teammate when you die 
 (Increases Health and Max Health based on your Health lvl for that teammate that round or until the teammate dies) - 
 lvl 1 5% health - lvl 2 10% health, so on...
-
+***
 199. Symbiotic Armor - (unlocked at start, not purchased) - Converts lost armor into health - 
 lvl 1 5% armor - lvl 2 10% armor, so on...
-
+***
 200. Damage Link - (unlocked at start, not purchased) - Links percentage of recieved damage to 1 teammate within 5 feet from you (your teammate has to have this skill for it to work) - 
 lvl 1 5% damage - lvl 2 10% damage, so on...
 201. Damage Link Distance - (unlocked at start, Needs Damage Link lvl 1 to work) - Increases distance of Damage Link - 
@@ -629,7 +631,7 @@ lvl 1 10 feet - lvl 2 15 feet, so on...
 lvl 1 regenerate 1 knife - lvl 2 regen 2, so on...
 210. ThrowingKnives RegenTime - (unlocked at start, Needs ThrowingKnives Regen lvl 1 to work) - decreases regen interval you gain knives - 
 lvl 1 59.5 seconds - lvl 2 59 sec, so on...
-
+***
 211. FlashnadePouch - (unlocked at start, not purchased) - Increases carrying capacity of Flash Grenades - 
 lvl 1 3 flashs - lvl 2 4 flashs, so on...
 
@@ -639,7 +641,7 @@ lvl 1 5 exp - lvl 2 10 exp, so on...
 
 213. BouncyBullets - (unlocked at start, not purchased) - Makes bullets bounce off of walls and the ground (does not bounce off of human/npc players or objects) - 
 lvl 1 1 time - lvl 2 2 times, so on...
-
+***
 214. PiercingBullets - (unlocked at start, not purchased) - Makes every type of bullet go through players so more than 1 person can be damaged at a time (each player after the first takes a 5% damage reduction, 
 so the 2nd player will recieve 5% less damage, the 3rd will recieve 10% less damage, maximum reduction 25% configurable) - 
 lvl 1 1 player - lvl 2 2 players, so on...
@@ -675,7 +677,7 @@ lvl 1 2 Homing grenade - lvl 2 3, so on...
 
 225. Flashlight - (unlocked at start, not purchased) - Enables you to use your flashlight - 
 Only 1 level
-
+***
 226. Deteamflash - (unlocked at start, not purchased) - Disables flash bang effect from teammates thrown flashes (Doesn't disable your own or enemies) - 
 Only 1 level
 
@@ -687,7 +689,7 @@ Only 1 level
 
 229. ImpulseMaster+  - (unlocked at start, not purchased) - Makes Impulse Pro give ammo to the unequipped weapon as well - 
 Only 1 level
-
+***
 230. Endurance - (unlocked at start, not purchased) - Makes it so you don't slow down when hurt (shot, fall, etc. does not counteract other skills) - 
 Only 1 level
 
@@ -705,7 +707,7 @@ lvl 1 110 HP - lvl 2 120 HP, so on...
 lvl 1 5 exp - lvl 2 10 exp, so on...
 236. ExpTime (unlocked at start, Needs ExpOvertime lvl 1 to work) - Decrease time interval of exp earned - 
 lvl 1 30 sec - lvl 2 60, so on...
-
+***
 237. SharpKnife (unlocked at start, not purchased) - Decreases the damage reduction on Ice Stab - 
 lvl 1 2% - lvl 2 4%, so on...
 
@@ -723,15 +725,15 @@ lvl 1 5 dmg - lvl 2 6 dmg, so on...
 lvl 1 6 feet - lvl 2 7 feet, so on...
 243. TrapMaster - (unlocked at minimum required level, Needs Trap lvl 1 to work) - Increases amount of time it stays active - 
 lvl 1 35 seconds - lvl 2 40 seconds, so on...
-
+***
 244. ExpCash - (unlocked at start, not purchased) - Chance that 2% of your cash turns into exp at the beginning of a round - 
 lvl 1 2% chance - lvl 2 4% chance, so on...
 245. ExpCash% - (unlocked at start, Needs ExpCash lvl 1 to work) - Increases the % that ExpCash gives you (max of 25%)- 
 lvl 1 5% - lvl 2 10%, so on...
-
+***
 245. TransfusionGrenade - (unlocked at start, not purchased) - When you damage an enemy with an hegrenade, all your teammates in the surrounding  10 foot area will be healed - 
 lvl 1 5 HP gained - lvl 2 10 HP, so on...
-
+***
 246. ArmorWolf - (unlocked at start, not purchased) - regain Armor from damaging enemies - 
 lvl 1 5% of damage - lvl 2 10%, so on...
 
@@ -739,7 +741,7 @@ lvl 1 5% of damage - lvl 2 10%, so on...
 lvl 1 2% chance - lvl 2 4%, so on...
 
 248. Coincide - (unlocked at start, not purchased) - % chance to increase your max hp/armor when damaging enemies with higher max hp/armor than you for that round - 
-
+***
 249. SnowStorm - (unlocked at start, not purchased) - % chance to Block nearby enemies from longjumping - 
 lvl 1 1% chance - lvl 2 2% chance, so on...
 250. SnowStormPro - (unlocked at start, Needs SnowStorm lvl 1 to work) - Every successful longjump block heals you -
@@ -782,11 +784,11 @@ lvl 1 +5 feet - lvl 2 +10 feet, so on...
 lvl 1 +1 foot - lvl 2 +2 feet, so on...
 265. EOD(Bomb) Technician - (unlocked at start, not purchased) - Takes less time to defuse bombs - 
 lvl 1 +0.5 meters - lvl 2 1 meter, so on...
-
+***
 266. AutoReloadKill - (unlocked at start, not purchased) - % Chance to Autoload (refill clip) on kill - 
 lvl 1 1% - lvl 2 2%, so on...
-
-267. AutoReloadEmpty - (unlocked at start, not purchased) - % Chance to Autoload (refill clip) when clip hits 0 bullets left - 
+***
+267. AutoRefill - (unlocked at start, not purchased) - % Chance to Autoload (refill clip instantly) when clip hits 1 bullet left - 
 lvl 1 3% - lvl 2 6%, so on...
 
 268. HPBooster - (unlocked at start, not purchased) - % Chance at the beginning of the round to increase everyones HP by 5 - 
@@ -809,7 +811,7 @@ lvl 1 5 HP/sec, 5% more dmg, and 5% less recoil - lvl 2 10 HP/sec, 10% more dmg,
 274. Battle Scan (Binded) - (locked, not purchased) - All enemies are revealed on radar to you and teammates that are within range and 
 take +15% damage for 2 sec - 
 lvl 1 extends time to 3 sec - lvl 2 4 sec, so on...
-
+***
 275. Overkill - (unlocked at start, not purchased) - Killing an enemy with more damage than their health adds the 
 excess damage to your next shot - 
 lvl 1 5% excess damage - lvl 2 10% excess damage, so on...
@@ -824,9 +826,9 @@ lvl 1 once per life - lvl 2 twice per life, so on...
 lvl 1 75 dmg - lvl 2 100 dmg, so on...
 279. ArmorBombMaster - (unlocked at start, Needs ArmorBomb lvl 1 to work) - Increases explosion radius - 
 lvl 1 10 feet - lvl 2 15 feet, so on...
-
+***
 280. Cooperation - (unlocked at start, not purchased) - Gain +% more exp/silver, etc for kills/objectives for being close to your teammates when you kill an enemy or do an objective - 
 lvl 1 1% more exp - lvl 2 2% more, so on...
-
+***
 281. ExpShare - (unlocked at start, not purchased) - Earn % Exp from kills your teammates make (does NOT split the exp between players) - 
 lvl 1 1% exp - lvl 2 2%, so on...
