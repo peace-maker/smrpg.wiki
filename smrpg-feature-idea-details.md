@@ -273,7 +273,7 @@ RPG Menu layout:
 Upgrade Sub-Menu:
 List all upgrades, how many Skill Points you have and pages of upgrades there are and which page your on.
 Show current skill lvl, max skill lvl and how much next skill lvl will cost and how many RPG levels it will take to max out the skill. 
-like so: Health => [2/16][Cost:25][Remaining:282lvls/1425SP] (If 5 SP/lvl and Health starting cost is 15)
+like so: Health => [2/16][Cost:25] [Remaining:282lvls/1425SP] (If 5 SP/lvl and Health starting cost is 15)
 
 Skill Info:
 - Lists each skill information (what it does, what it counteracts, How much SP you've invested on each skill, how much SP you need till max skill level, The Author, etc.)
