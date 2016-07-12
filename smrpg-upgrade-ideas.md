@@ -1,6 +1,6 @@
 Some upgrades on the list are already in smrpg, or a variation of the upgrade. (just to keep track of config, details, etc.)
 
-I've put three stars (***... EDIT: just realized they make lines instead of stars. so a LINE!) ABOVE the ones that i think are most feasible.
+I've put three stars (***... EDIT: just realized they make lines instead of stars. so a LINE!) ABOVE the ones that i think are most feasible. I will add Upgrade Requests as we go along for them.
 
 *For Light Firearms, Heavy Firearms, Grenades, Miscellaneous, and Engineer, Each item is locked (restricted) until that level is bought, can remove/add items from each list in a config.
 
