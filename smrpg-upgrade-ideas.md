@@ -6,7 +6,7 @@ I've put three stars (***... EDIT: just realized they make lines instead of star
 
 Skills: (currently 280 skills)
 ***
-1. Light Firearms (Secondary Weapons) - (Unlocked at start, can pick which weapon to use from purchased) - 
+1. [color=green]Light Firearms[/color] (Secondary Weapons) - (Unlocked at start, can pick which weapon to use from purchased) - 
 
 For CS:S - Default Knife/Glock - lvl 1 P228 - lvl 2 five-seven - lvl 3 USP - lvl 4 deagle - lvl 5 dualies
 
