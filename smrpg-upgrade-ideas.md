@@ -2,7 +2,7 @@ Some upgrades on the list are already in smrpg, or a variation of the upgrade. (
 
 I've put three stars (***... EDIT: just realized they make lines instead of stars. so a LINE!) ABOVE the ones that i think are most feasible.
 
-*For Light Firearms, Heavy Firearms, Grenades, Miscellaneous, and Engineer, Each item is locked (restricted) until that level is bought, can remove items from each list in a config.
+*For Light Firearms, Heavy Firearms, Grenades, Miscellaneous, and Engineer, Each item is locked (restricted) until that level is bought, can remove/add items from each list in a config.
 
 Skills: (currently 280 skills)
 ***
