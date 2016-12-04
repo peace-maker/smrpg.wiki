@@ -9,7 +9,7 @@ For Admins:
 * [Admin commmands](Admin-commands)
 * Admin menu
 * Managing upgrades
-* ConVar list
+* [ConVar list](ConVar-list)
 * [Importing from THC RPG](Importing-THC-RPG-database)
 
 For Developers:
