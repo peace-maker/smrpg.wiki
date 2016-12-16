@@ -66,6 +66,11 @@ Punishes players for suiciding.
 * `smrpg_antiselfkill_lastattack` - Only take experience, if the selfkiller got attacked by someone in the last x seconds. (Default 10)
 * `smrpg_antiselfkill_exppunish` - Take x% of the experience required for the next level. (Default 0.1)
 
+### `smrpg_chattags` Chat Tags
+Add RPG level and/or rank in front of chat messages.
+* `smrpg_chattags_maxrank` - Show the rank of the player up until this value in front of his name in chat. -1 to disable, 0 to show for everyone. (Default 10)
+* `smrpg_chattags_showlevel` - Show the level of the player in front of his name in chat? (Default 1)
+
 ### `smrpg_chatxpstats` Chat Experience Stats
 Shows some RPG stats on events in chat.
 * `smrpg_chatxpstats_printkillxp` - Show experience earned for last kill in chat by default? (Default 0)
