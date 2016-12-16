@@ -82,6 +82,7 @@ Punishes players for suiciding.
 
 ### `smrpg_chattags` Chat Tags
 Add RPG level and/or rank in front of chat messages.
+There are two chat processors supported which can be chosen using the `USE_SIMPLE_PROCESSOR` define while compiling. By default it will compile using the [Chat Processor](https://forums.alliedmods.net/showthread.php?t=286913), but it optionally can be compiled to support the old [Simple Chat Processor](https://forums.alliedmods.net/showthread.php?t=198501) too. In the snapshot builds, the `smrpg_chattags_cp.smx` uses the Chat Processor and the `smrpg_chattags_scp.smx` uses the Simple Chat Processor.
 * `smrpg_chattags_maxrank` - Show the rank of the player up until this value in front of his name in chat. -1 to disable, 0 to show for everyone. (Default 10)
 * `smrpg_chattags_showlevel` - Show the level of the player in front of his name in chat? (Default 1)
 
