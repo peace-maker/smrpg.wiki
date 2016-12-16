@@ -1,18 +1,18 @@
 Welcome to the smrpg wiki!
 
 For Players:
-* [Available chat commands](Public-commands)
-* How to play
-* Upgrade descriptions
+* [[Available chat commands|Public Commands]]
+* [[How to play|How to player]]
+* [[Upgrade descriptions|Upgrade descriptions]]
 
 For Admins:
-* [Admin commmands](Admin-commands)
-* Admin menu
-* Managing upgrades
-* [ConVar list](ConVar-list)
-* [Importing from THC RPG](Importing-THC-RPG-database)
+* [[Admin commmands|Admin commands]]
+* [[Admin menu|Admin menu]]
+* [[Managing upgrades|Managing upgrades]]
+* [[ConVar list|ConVar list]]
+* [[Importing from THC RPG|Importing THC RPG database]]
 
 For Developers:
-* Creating upgrades
-* Writing an experience module
-* API
+* [[Creating upgrades|Creating upgrades]]
+* [[Writing an experience module|Experience modules]]
+* [[API|API]]
