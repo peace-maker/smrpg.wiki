@@ -2,7 +2,7 @@ Welcome to the smrpg wiki!
 
 For Players:
 * [[Available chat commands|Public Commands]]
-* [[How to play|How to player]]
+* [[How to play|How to play]]
 * [[Upgrade descriptions|Upgrade descriptions]]
 
 For Admins:
