@@ -3,6 +3,20 @@
 There are several options to customize the plugin. Lots of console variables (ConVars) are created for each module in `[mod]/cfg/sourcemod/` like `[mod]/cfg/sourcemod/plugin.smrpg.cfg`. Additionally there are other config files in `[mod]/addons/sourcemod/configs/smrpg`.
 Every upgrade generates it's own config file in `[mod]/cfg/sourcemod/smrpg/`.
 
+## Table of Contents
+* [`smrpg` Core](#smrpg-core)
+* [SM:RPG Modules](#smrpg-modules)
+  * [`smrpg_antisuicide` Anti-Selfkill](#smrpg_antisuicide-anti-selfkill)
+  * [`smrpg_chattags` Chat Tags](#smrpg_chattags-chat-tags)
+  * [`smrpg_chatxpstats` Chat Experience Stats](#smrpg_chatxpstats-chat-experience-stats)
+  * [`smrpg_commandlist` Command List](#smrpg_commandlist-command-list)
+  * [`smrpg_cstrike` Counter-Strike Experience Module](#smrpg_cstrike-counter-strike-experience-module)
+  * [`smrpg_effects` Effect Hub](#smrpg_effects-effect-hub)
+  * [`smrpg_gifting` Credit Gifting](#smrpg_gifting-credit-gifting)
+  * [`smrpg_resetstats` Reset interval](#smrpg_resetstats-reset-interval)
+  * [`smrpg_turbomode` Turbo Mode](#smrpg_turbomode-turbo-mode)
+* [Upgrade configuration](#upgrade-configuration)
+
 ## `smrpg` Core
 * `smrpg_enable` - If set to 1, SM:RPG is enabled, if 0, SM:RPG is disabled (Default 1)
 * `smrpg_ffa` - Free-For-All mode to ignore teams and handle teammates as if they're enemies? (Default 0)
