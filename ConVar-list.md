@@ -31,6 +31,7 @@ Every upgrade generates it's own config file in `[mod]/cfg/sourcemod/smrpg/`.
 * `smrpg_save_interval` - Interval (in seconds) that player data is auto saved (0 = off) (Default 150)
 * `smrpg_player_expire` - Sets how many days until an unused player account is deleted (0 = never) (Default 30)
 * `smrpg_allow_selfreset` - Are players allowed to reset their own rpg stats in the settings menu? (Default 1)
+* `smrpg_allow_sell_disabled_upgrade` - Allow players to sell a level of an upgrade they already purchased even if the upgrade is disabled? (Default 0)
 * `smrpg_bot_maxlevel` - The maximum level a bot can reach until its stats are reset (0 = infinite) (Default 250)
 * `smrpg_bot_maxlevel_reset` - Reset the bot to level 1, if the bot reaches the maxlevel for bots? (Default 1)
 * `smrpg_player_maxlevel` - The maximum level a player can reach until he stops getting more experience. (0 = infinite) (Default 0)
