@@ -13,6 +13,7 @@ Every upgrade generates it's own config file in `[mod]/cfg/sourcemod/smrpg/`.
   * [`smrpg_cstrike` Counter-Strike Experience Module](#smrpg_cstrike-counter-strike-experience-module)
   * [`smrpg_effects` Effect Hub](#smrpg_effects-effect-hub)
   * [`smrpg_gifting` Credit Gifting](#smrpg_gifting-credit-gifting)
+  * [`smrpg_keyhint_info` Stats Info Panel](#smrpg_keyhint_info-stats-info-panel)
   * [`smrpg_resetstats` Reset interval](#smrpg_resetstats-reset-interval)
   * [`smrpg_turbomode` Turbo Mode](#smrpg_turbomode-turbo-mode)
 * [Upgrade configuration](#upgrade-configuration)
@@ -117,6 +118,10 @@ Central place for effects.
 ### `smrpg_gifting` Credit Gifting
 Players are able to gift credits to other players
 * `smrpg_gifting_minlevel` - The minimum level a player has to be to be allowed to gift credits to other players. (Default 10)
+
+### `smrpg_keyhint_info` Stats Info Panel
+Shows some RPG stats in a panel on the screen
+* `smrpg_hide_infopanel_default` - Hide the info panel by default for new players? They'll have to enable it themselves. (Default 0)
 
 ### `smrpg_resetstats` Reset interval
 Resets the stats every x months
