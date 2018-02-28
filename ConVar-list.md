@@ -135,6 +135,7 @@ Resets the stats every x months
 Highers levelup rates for the current map. Stats are not saved.
 * `smrpg_turbomode_enabled` - Enable SM:RPG turbo mode with higher experience and credits rates. (Default 0)
 * `smrpg_turbomode_announce` - Announce turbomode to all players in chat when it's enabled. (Default 1)
+* `smrpg_turbomode_persist_changes` - Keep the player's stat changes while turbo mode is active and don't set them to level 1 beforehand? (Default 0)
 * `smrpg_turbomode_expmultiplier` - Multiply all earned experience by this value. (Default 3)
 * `smrpg_turbomode_creditsmultiplier` - Multiply all earned credits by this value. (Default 2)
 
