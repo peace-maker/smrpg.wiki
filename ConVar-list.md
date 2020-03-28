@@ -99,6 +99,7 @@ Teaches players about available rpg commands.
 
 ### `smrpg_cstrike` Counter-Strike Experience Module
 Counter-Strike specific calculations for SM:RPG
+* `smrpg_exp_non_objective_teamwin` - Should the winning team get smrpg_exp_teamwin experience for other reasons than completing an objective like killing all players of the enemy team or a timeout? (Default 0)
 * `smrpg_exp_kill_assist` - Experience for assisting in killing a player multiplied by the victim's level (Default 10.0)
 * `smrpg_exp_headshot` - Experience extra for a headshot (Default 50.0)
 * `smrpg_exp_bombplanted` - Experience multipled by the experience required for the player's next level and the team ratio given for planting the bomb (Default 0.15)
