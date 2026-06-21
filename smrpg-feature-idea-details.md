@@ -7,12 +7,12 @@ I've covered a lot of detail here, but if you have any questions let me know or 
 *******************************************************
 *******MAY USE THIS INSTEAD OF SOME SKILLS!************
 - Craft Gold coins with X amount of silver coins.
-- A % chance to gain Silver coins by killing enemies. Silver is used to buy Premium (24 hrs) and you can buy Exp, levels, restricted weapons, items, etc. 
-(Configurable, % chance increases each prestige tier)
+- A % chance (5% Default) to gain Silver coins by killing enemies, and a 5% chance to lose Silver when you die. Silver is used to buy Premium (24 hrs) and you can buy Exp, levels, restricted weapons, items, Money, etc.
+(Configurable, % chance increases each prestige tier and by the Silver Chance skill.)
 When you earn 500 silver, you can convert it to 1 gold. When you convert it, it automatically gets stored in the bank so you wont lose it. You can store the Silver, but only in lump sums (ex: 500+)
 - Buy Prestige tiers with gold coins. Each higher tier of Prestige costs more gold. Which means each Prestige tier you'll need to get more silver in order to buy prestige.
-- When you buy Prestige, it resets your RPG skills, but unlocks higher tier skills/skill levels, and gives increased hp, armor, damage, SP/level, and creditpool at level 1. can edit what skills/skill levels, HP/Armor amount, 
-Damage % increase (for all weapons), SP/level, and creditpool (Creditpool amount are given each prestige tier).
+- When you buy Prestige, it resets your RPG skills and level, but unlocks higher tier skills/skill levels, and gives increased hp, armor, damage, SP/level, and starting sp at level 1. can edit what skills/skill levels, HP/Armor amount, 
+Damage % increase (for all weapons), SP/level, and starting sp (starting sp amount are given each prestige tier).
 - RPG Levels and Prestige tiers gives players a rank that shows in the leaderboard. (Like new players will have a [Tier 0]Lvl 1, prestige tier 1 players would have a [Tier 1]Lvl 1, etc.
 
 - Players earn extra exp for killing higher tiers. Players Don't earn extra for lower/same tiered players.
@@ -23,6 +23,22 @@ Example: get 500 kills and do 10,000 damage (increases the higher the rank) with
 which increases the damage the deagle does by 5%, increases amount of ammo in the clip, and stock.(increases the higher the rank) (All configurable)
 - Each players weapon rank level-up broadcasts it to the player in chat. (or everyone/teammates only, configurable)
 - Each weapon rank decreases recoil, increases weapon fire rate, and more.
+
+Items have a chance to drop from killing enemies
+Items have a random attribute to them, and the higher the tier, the better the stat.
+There are different tiers of items. Common(worst), magic, rare, epic, legendary, unique(best)
+Equipable item slots:
+Amulets
+Rings
+Chest Armors
+Gloves
+Belts
+Pants
+Boots
+Weapons
+Offhands
+
+The attributes: HP, Armor, Regen, speed, Dmg reduction, vampire, etc.
 
 ***END***
 *******************************************************
